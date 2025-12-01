@@ -11,45 +11,48 @@ const Container = styled.section`
 
 const CardBox = styled.div`
   margin: 1em 2em;
-  max-width: 400px;
+  max-width: 700px;
   background-color: white;
   border-radius: 1.5em;
   overflow: hidden;
+  display: flex;
 
-  @media (min-width: 650px) {
-    display: flex;
-    max-width: 700px;
+  @media (max-width: 920px) {
+    display: block;
+    max-width: 400px;
   }
 `;
 
 const ImageWrapper = styled.div`
-  width: 100%;
+  flex: 0 0 45%;
+  max-width: 350px;
 
-  @media (min-width: 650px) {
-    flex: 0 0 45%;
-    max-width: 350px;
+  @media (max-width: 920px) {
+    flex: none;
+    width: 100%;
+    max-width: 100%;
   }
 `;
 
 const DesktopImage = styled.img`
-  display: none;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 450px;
+  object-fit: cover;
 
-  @media (min-width: 650px) {
-    display: block;
-    width: 100%;
-    height: 100%;
-    min-height: 450px;
-    object-fit: cover;
+  @media (max-width: 920px) {
+    display: none;
   }
 `;
 
 const MobileImage = styled.img`
-  width: 100%;
-  height: auto;
-  display: block;
+  display: none;
 
-  @media (min-width: 650px) {
-    display: none;
+  @media (max-width: 920px) {
+    display: block;
+    width: 100%;
+    height: auto;
   }
 `;
 
@@ -59,10 +62,7 @@ const CardText = styled.div`
   justify-content: space-between;
   text-align: left;
   padding: 1.5em 2em;
-
-  @media (min-width: 650px) {
-    flex: 1;
-  }
+  flex: 1;
 `;
 
 const Product = styled.p`
@@ -80,28 +80,28 @@ const Product = styled.p`
 
 const ProductTitle = styled.h2`
   max-width: 100%;
-  font-size: 19px;
+  font-size: 22px;
   font-weight: 700;
   font-family: "Inter", sans-serif;
   line-height: 1.3;
   margin: 0.6em 0 0.7em 0;
 
-  @media (min-width: 650px) {
-    font-size: 22px;
+  @media (max-width: 920px) {
+    font-size: 19px;
   }
 `;
 
 const Description = styled.p`
   font-family: "Inter", sans-serif;
   width: 100%;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 150%;
   color: #434343;
   font-weight: 400;
   margin-bottom: 1.5em;
 
-  @media (min-width: 650px) {
-    font-size: 16px;
+  @media (max-width: 920px) {
+    font-size: 14px;
   }
 `;
 
